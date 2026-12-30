@@ -18,7 +18,7 @@
     Date(s) Tested  : 2026-12-30
     Tested By       : Dean Shlemon
     Systems Tested  : Windows 11 Pro
-    PowerShell Ver. : 
+    PowerShell Ver. : 5.1
 
 .USAGE
     Run as Administrator.
